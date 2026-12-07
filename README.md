@@ -172,12 +172,6 @@ class PreetikaKour:
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kourpreetika&theme=tokyonight&cache_seconds=1800" width="100%" />
-
-</div>
-
-<div align="center">
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kourpreetika&theme=tokyonight" width="32%" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kourpreetika&theme=tokyonight&cache_seconds=1800" width="32%" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Kourpreetika&theme=tokyonight&utcOffset=5.5&cache_seconds=1800" width="32%" />
