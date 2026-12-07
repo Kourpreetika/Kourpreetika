@@ -131,7 +131,6 @@ class PreetikaKour:
 | Project | What it does |
 | --- | --- |
 | [**CodeMind AI**](https://github.com/Kourpreetika/codemind) | RAG assistant that answers questions about a codebase |
-| [**BrightWords**](https://github.com/Kourpreetika/dsatm) | Inclusive learning platform for children with disabilities · 1st at Aurora Tech Fest |
 | [**UPI Payments Analytics**](https://github.com/Kourpreetika/upi-payments-analytics-fraud-detection) | 550K+ transactions analyzed for trends, failures, and fraud |
 | [**Voicebot**](https://github.com/Kourpreetika/Voicebot-Livekit) | Real-time AI voice assistant with LiveKit |
 | [**Health Tracker**](https://github.com/Kourpreetika/Health-Tracker) | Personal health records with trend charts |
