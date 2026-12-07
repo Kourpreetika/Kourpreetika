@@ -130,7 +130,6 @@ class PreetikaKour:
 
 | Project | What it does |
 | --- | --- |
-| [**CIPHERS**](https://github.com/karthik1codes/ciphers_2.0) | Privacy-preserving academic credentials with decentralized identifiers and selective disclosure |
 | [**CodeMind AI**](https://github.com/Kourpreetika/codemind) | RAG assistant that answers questions about a codebase |
 | [**FinTech Fraud Risk Analytics**](https://github.com/Kourpreetika/fintech-fraud-risk-analytics) | Machine-learning pipeline that scores credit-card transactions by fraud risk |
 | [**Voicebot**](https://github.com/Kourpreetika/Voicebot-Livekit) | Real-time AI voice assistant with LiveKit |
