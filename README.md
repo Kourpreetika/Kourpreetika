@@ -145,33 +145,6 @@ class PreetikaKour:
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=Kourpreetika&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=1800" />
-<img width="49%" src="https://streak-stats.demolab.com/?user=Kourpreetika&theme=tokyonight&hide_border=true&cache_seconds=1800" />
-
-</div>
-
-<div align="center">
-
-<img width="42%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Kourpreetika&theme=tokyonight&hide_border=true&cache_seconds=1800" />
-
-</div>
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophies.vercel.app/?username=Kourpreetika&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=4" />
-
-</div>
-
----
-
 ## 📈 Contribution Activity
 
 <div align="center">
