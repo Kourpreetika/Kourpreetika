@@ -170,13 +170,11 @@ class PreetikaKour:
 
 ---
 
-## 💡 A Dev Quote
+## 💡 A Random Dev Quote
 
 <div align="center">
 
-<em>“Of the many forms of false culture, a premature converse with abstractions is perhaps the most likely to prove fatal to the growth of a masculine vigour of intellect.”</em>
-
-— George Boole
+[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Of%20the%20many%20forms%20of%20false%20culture%2C%20a%20premature%20converse%20with%20abstractions%20is%20perhaps%20the%20most%20likely%20to%20prove%20fatal%20to%20the%20growth%20of%20a%20masculine%20vigour%20of%20intellect.&author=George%20Boole)](https://github.com/piyushsuthar/github-readme-quotes)
 
 </div>
 
