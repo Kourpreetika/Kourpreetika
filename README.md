@@ -130,11 +130,17 @@ class PreetikaKour:
 
 | Project | What it does |
 | --- | --- |
+| [**CIPHERS**](https://github.com/karthik1codes/ciphers_2.0) | Privacy-preserving academic credentials with decentralized identifiers and selective disclosure |
 | [**CodeMind AI**](https://github.com/Kourpreetika/codemind) | RAG assistant that answers questions about a codebase |
-| [**UPI Payments Analytics**](https://github.com/Kourpreetika/upi-payments-analytics-fraud-detection) | 550K+ transactions analyzed for trends, failures, and fraud |
+| [**FinTech Fraud Risk Analytics**](https://github.com/Kourpreetika/fintech-fraud-risk-analytics) | Machine-learning pipeline that scores credit-card transactions by fraud risk |
 | [**Voicebot**](https://github.com/Kourpreetika/Voicebot-Livekit) | Real-time AI voice assistant with LiveKit |
-| [**Health Tracker**](https://github.com/Kourpreetika/Health-Tracker) | Personal health records with trend charts |
+| [**UPI Payments Analytics**](https://github.com/Kourpreetika/upi-payments-analytics-fraud-detection) | 550K+ transactions analyzed for trends, failures, and fraud |
+| [**Customer Shopping Behaviour Analysis**](https://github.com/Kourpreetika/customer_shopping_analysis) | Purchasing patterns, revenue trends, and seasonal sales insights |
 | [**SafeRide**](https://github.com/Kourpreetika/safeTrip) | Real-time cab safety, live tracking, and SOS alerts |
+| [**Health Tracker**](https://github.com/Kourpreetika/Health-Tracker) | Personal health records with trend charts |
+| [**Ingredient Check**](https://github.com/Kourpreetika/ingredient_check) | OCR label scanner that flags harmful food ingredients |
+| [**Sorting Visualizer**](https://github.com/Kourpreetika/Sorting_visualizer) | C++ and SDL2 animation of six sorting algorithms |
+| [**Contact Management System**](https://github.com/Kourpreetika/contact-management-system) | Menu-driven C++ app to add, search, edit, and delete contacts |
 
 </div>
 
