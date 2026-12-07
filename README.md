@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=PREETIKA%20KOUR&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ISE%20Undergrad%20%7C%20Software%20Developer%20%7C%20AI%20Enthusiast&descAlignY=60&descAlign=50&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=PREETIKA%20KOUR&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20AI%20Engineer%20%7C%20Data%20Analyst&descAlignY=60&descAlign=50&descSize=18" />
 
 </div>
 
@@ -34,7 +34,7 @@
 class PreetikaKour:
     def __init__(self):
         self.name       = "Preetika Kour"
-        self.role       = "ISE Undergraduate · Software Developer"
+        self.role       = "Software Developer · AI Engineer · Data Analyst"
         self.education  = "B.E. Information Science, MVJ College of Engineering (2023–2027)"
         self.location   = "Bengaluru, India 🇮🇳"
         self.focus      = ["Full-Stack Apps", "AI/ML", "Data Analytics"]
